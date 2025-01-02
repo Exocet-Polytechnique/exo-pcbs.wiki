@@ -1,5 +1,5 @@
 ## Bus CAN et Boucles HVIL
-  - GND
+  - [ ] GND
   - CAN_H
   - CAN_L
   - +5V
