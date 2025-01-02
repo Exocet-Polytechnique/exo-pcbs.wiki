@@ -8,8 +8,6 @@
   - HVIL_MOTOR (+24V)
 
 ## Tous les PCBs avec STM32 (numéros 1 à 8)
-- **Cockpit (1)**
-  
   - Alimentation (incluant un diviseur de tension et une diode Zener)
   - STM32G474RBT6 (et régulation de l'alimentation)
   - Connexion pour la programmation
@@ -27,6 +25,9 @@
   - **Boutons :**
     - Bouton pour reset la flash (à déterminer)
     - Bouton pour reset le programme (à déterminer)
+  
+
+## Cockpit (1)
   - 3 entrées GPIO (boutons)
   - 3 sorties GPIO (DEL d'état)
 
