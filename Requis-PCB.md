@@ -19,12 +19,12 @@
   - Fusible(s)
   - Plans GND et Vcc
   - Trous de montage (emplacement à déterminer avec l'équipe de structure)
+  - Switch et multiplexeur pour programmation (si nécessaire)
   - **DELs :**
     - 1 DEL par périphérique connecté
     - 1 DEL pour l'état du STM32
     - 1 DEL pour l'alimentation
   - **Boutons :**
-    - Switch et multiplexeur pour programmation (si nécessaire)
     - Bouton pour reset la flash (à déterminer)
     - Bouton pour reset le programme (à déterminer)
   - 3 entrées GPIO (boutons)
