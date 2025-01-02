@@ -1,7 +1,4 @@
-# Bus CAN et Boucles HVIL
-
-## Tous les PCBs avec STM32 (numéros 1 à 8)
-- **Cockpit (1)**
+## Bus CAN et Boucles HVIL
   - GND
   - CAN_H
   - CAN_L
@@ -9,6 +6,10 @@
   - +24V
   - HVIL_ALL (+24V)
   - HVIL_MOTOR (+24V)
+
+## Tous les PCBs avec STM32 (numéros 1 à 8)
+- **Cockpit (1)**
+  
   - Alimentation (incluant un diviseur de tension et une diode Zener)
   - STM32G474RBT6 (et régulation de l'alimentation)
   - Connexion pour la programmation
