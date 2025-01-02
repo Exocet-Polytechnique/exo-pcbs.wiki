@@ -37,7 +37,6 @@
   - Connecteur pour capteur température (pas les JST PH, mais choisir un connecteur unique
 pour tous les capteurs de température sur le bateau)
 
-
 ## Batteries (4 et 5)
   - LTC2944 (battery gauge)
   - Connecteur pour capteur de température (voir Contrôleurs de Fuel Cells)
@@ -45,3 +44,29 @@ pour tous les capteurs de température sur le bateau)
   - Relai pour couper la batterie (test sans LOAD / Open Circuit Voltage)
   - Résistance shunt
   - Connecteur pour fils de la batterie (ring terminal ou log terminal)
+
+## Hydrogène (6)
+  - 2 connecteur pour manomètres (3 pins)
+  - 2 relais pour les actuateurs des valves
+  - 2 connecteurs pour les actuateurs des valves (6 pins)
+  - 2 connecteurs pour capteur de température (voir Contrôleurs de Fuel Cells)
+
+## DC-DC (7)
+  - 2 relais pour contacteurs
+  - Connecteur vers réseau CAN pour DC-DC
+  - Convertisseur 24V à 12V
+
+## Haute puissance (8)
+  - 1 entrée GPIO (DMS)
+  - 1 relai pour contacteur (connecté directement au DMS)
+
+## Écran (Raspberry Pi) (9)
+  - Connecteur GPIO RPi
+  - Alimentation RPi
+  - MCP2515T-I (CAN controller)
+  - TJA1050T (CAN tranceiver)
+  - X49SM8MSD2SC (Oscillateur pour bus CAN; à déterminer)
+  - Connecteur vers réseau CAN
+
+## Télémétrie (10)
+  - Rien pour cette année
