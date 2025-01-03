@@ -22,6 +22,10 @@ $$
 R = 97.5 \Omega
 $$
 
+# High-speed external (HSE) oscillator
+![image](https://github.com/user-attachments/assets/2fa018cc-c2d4-456b-a7b7-9c696e1baa51)
+
+
 ### Choix des condensateurs de l'oscillateur
 $$
 C_{L} = 2 * (C_{load} - C_{stray})
