@@ -8,7 +8,7 @@ $$
 R = \frac{5V - 2V}{0.02 \, \text{A}}
 $$
 $$
-R = 150 \, \Omega
+R = 150 \Omega
 $$
 
 ### Choix de la résistance des LED des périphériques (bleues)
@@ -19,5 +19,16 @@ $$
 R = \frac{5V - 3.05V}{0.02 \, \text{A}}
 $$
 $$
-R = 97.5 \, \Omega
+R = 97.5 \Omega
+$$
+
+### Choix des condensateurs de l'oscillateur
+$$
+C_{L} = 2 * (C_{load} - C_{stray})
+$$
+$$
+R = \frac{5V - 3.05V}{0.02 \, \text{A}}
+$$
+$$
+R = 97.5 \Omega
 $$
