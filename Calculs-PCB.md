@@ -5,7 +5,7 @@ $$
 R = \frac{V_{in} - V_{LED}}{I_{LED}}
 $$
 $$
-R = \frac{5V - 2V}{0.02 \, \text{A}}
+R = \frac{5V - 2V}{0.02 \text{A}}
 $$
 $$
 R = 150 \Omega
@@ -16,7 +16,7 @@ $$
 R = \frac{V_{in} - V_{LED}}{I_{LED}}
 $$
 $$
-R = \frac{5V - 3.05V}{0.02 \, \text{A}}
+R = \frac{5V - 3.05V}{0.02 \text{A}}
 $$
 $$
 R = 97.5 \Omega
@@ -27,8 +27,8 @@ $$
 C_{L} = 2 * (C_{load} - C_{stray})
 $$
 $$
-R = \frac{5V - 3.05V}{0.02 \, \text{A}}
+C_{L} = 2 * (20 pF - 5 pF)
 $$
 $$
-R = 97.5 \Omega
+C_{L} = 30 pF
 $$
