@@ -11,7 +11,7 @@
   - [ ] Alimentation (incluant un diviseur de tension et une diode Zener)
   - [x] STM32G474RBT6 (et régulation de l'alimentation)
   - [ ] Connexion pour la programmation
-  - [x] TJA1050T (CAN transceiver)
+  - [x] CAN Transceiver (SN65HVD230DR)
   - [ ] Connecteur pour réseau CAN
   - [x] HSE Oscillator (X49SM8MSD2SC)
   - [ ] Fusible(s)
