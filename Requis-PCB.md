@@ -13,15 +13,15 @@
   - [ ] Connexion pour la programmation
   - [x] TJA1050T (CAN transceiver)
   - [ ] Connecteur pour réseau CAN
-  - [ ] X49SM8MSD2SC (Oscillateur pour bus CAN)
+  - [x] HSE Oscillator (X49SM8MSD2SC)
   - [ ] Fusible(s)
   - [ ] Plans GND et Vcc
   - [ ] Trous de montage (emplacement à déterminer avec l'équipe de structure)
   - [ ] Switch et multiplexeur pour programmation (si nécessaire)
-  - [x] **DELs :**
-    - [x] 1 DEL par périphérique connecté
-    - [x] 1 DEL pour l'état du STM32
-    - [x] 1 DEL pour l'alimentation
+  - [ ] **DELs :**
+    - [ ] 1 DEL par périphérique connecté
+    - [ ] 1 DEL pour l'état du STM32
+    - [ ] 1 DEL pour l'alimentation
   - [ ] **Boutons :**
     - [ ] Bouton pour reset la flash (à déterminer)
     - [ ] Bouton pour reset le programme (à déterminer)
