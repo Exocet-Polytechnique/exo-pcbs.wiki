@@ -12,7 +12,7 @@
   - [x] STM32G474RBT6 (et régulation de l'alimentation)
   - [ ] Connexion pour la programmation
   - [x] CAN Transceiver (SN65HVD230DR)
-  - [ ] Connecteur pour réseau CAN
+  - [ ] Network Connector (M12)
   - [x] HSE Oscillator (X49SM8MSD2SC)
   - [ ] Fusible(s)
   - [ ] Plans GND et Vcc
