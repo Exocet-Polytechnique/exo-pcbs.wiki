@@ -10,20 +10,18 @@
 ## Tous les PCBs avec STM32 (numéros 1 à 8)
   - [ ] Alimentation (incluant un diviseur de tension et une diode Zener)
   - [x] STM32G474RBT6 (et régulation de l'alimentation)
-  - [ ] Connexion pour la programmation
+  - [x] Connexion pour la programmation
   - [x] CAN Transceiver (SN65HVD230DR)
   - [ ] Network Connector (M12)
   - [x] HSE Oscillator (X49SM8MSD2SC)
   - [ ] Fusible(s)
   - [ ] Plans GND et Vcc
-  - [ ] Trous de montage (emplacement à déterminer avec l'équipe de structure)
-  - [ ] Switch et multiplexeur pour programmation (si nécessaire)
+  - [x] Trous de montage (emplacement à déterminer avec l'équipe de structure)
   - [ ] **DELs :**
     - [ ] 1 DEL par périphérique connecté
     - [ ] 1 DEL pour l'état du STM32
     - [ ] 1 DEL pour l'alimentation
   - [ ] **Boutons :**
-    - [ ] Bouton pour reset la flash (à déterminer)
     - [ ] Bouton pour reset le programme (à déterminer)
   
 
