@@ -8,19 +8,19 @@
   - [ ] HVIL_MOTOR (+24V)
 
 ## Tous les PCBs avec STM32 (numéros 1 à 8)
-  - [ ] Alimentation (incluant un diviseur de tension et une diode Zener)
+  - [x] Alimentation (incluant un diviseur de tension et une diode Zener)
   - [x] STM32G474RBT6 (et régulation de l'alimentation)
   - [x] Connexion pour la programmation
   - [x] CAN Transceiver (SN65HVD230DR)
   - [x] Network Connector (M12)
   - [x] HSE Oscillator (X49SM8MSD2SC)
-  - [ ] Fusible(s)
+  - [x] Fusible(s)
   - [ ] Plans GND et Vcc
   - [x] Trous de montage (emplacement à déterminer avec l'équipe de structure)
   - [ ] **DELs :**
     - [ ] 1 DEL par périphérique connecté
     - [ ] 1 DEL pour l'état du STM32
-    - [ ] 1 DEL pour l'alimentation
+    - [x] 1 DEL pour l'alimentation
   - [ ] **Boutons :**
     - [ ] Bouton pour reset le programme (à déterminer)
   
