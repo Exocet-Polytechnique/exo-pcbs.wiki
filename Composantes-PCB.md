@@ -1,4 +1,7 @@
-## Calculs pour le template des PCB
+# Microcontroller - STM32G474RBT6 - STMicroelectronics
+## Reset
+
+# LEDs
 
 ### Choix de la résistance des LED d'Alimentation et d'État
 $$
