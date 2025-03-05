@@ -52,7 +52,7 @@ $$
 ## Operating Mode: Slope Control
 > Références:
 >> ![Table 6. TRANSCEIVER MODES (SN65HVD230, SN65HVD231)](https://github.com/user-attachments/assets/8de78d96-8681-4a6c-b525-ca31c8f9a914)
->> Datasheet _LD39050PU33R_, section _OPERATING MODES - Slope Control_ et tableau 6 _TRANSCEIVER MODES (SN65HVD230, SN65HVD231)_
+>> Datasheet _LD39050PU33R_, section _OPERATING MODES - Slope Control_ et tableau 6. _TRANSCEIVER MODES (SN65HVD230, SN65HVD231)_
 >
 >> ![Waveshare SN65HVD230 CAN Board](https://github.com/user-attachments/assets/374610a1-3049-40c5-be19-a74569a96790)  
 >> [Waveshare SN65HVD230 CAN Board](https://www.waveshare.com/wiki/SN65HVD230_CAN_Board)
