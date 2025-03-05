@@ -1,7 +1,23 @@
-# Microcontroller - STM32G474RBT6 - STMicroelectronics
-## Reset
-> ![image](https://github.com/user-attachments/assets/f055e28b-7c94-4ed4-84cb-6c7e77f858f3)  
-> STM32G474RBT6 Datasheet, section 5.3.15
+# HSE Oscillator 8MHz - X49SM8MSD2SC (High-Speed External)
+
+## Valeur des condensateurs de l'oscillateur
+
+![AN2867 - Guidelines for oscillator design on STM8AF-AL-S and STM32 MCUs-MPUs](https://github.com/user-attachments/assets/2fa018cc-c2d4-456b-a7b7-9c696e1baa51)
+
+- $R_{Ext}$ : Généralement non-utilisé
+- $C_{stray} = 5pF$ : _Stray capacitance_ du STM32 et du PCB
+- $C_{load} = 20pF$ : _Load capacitance_ de l'oscillateur
+- $C_{L} = C_{L1} = C_{L2}$ : Valeur des condensateur externes
+
+$$
+C_{load} = \frac{C_{L1} * C_{L2}}{C_{L1} + C_{L2}} + C_s \Rightarrow C_{L} = 2 * (C_{load} - C_{stray})
+$$
+$$
+C_{L} = 2 * (20 pF - 5 pF)
+$$
+$$
+C_{L} = 30 pF
+$$
 
 # LEDs
 
@@ -27,23 +43,7 @@ $$
 R = 97.5 \Omega
 $$
 
-# High-speed external (HSE) oscillator
-
-## Valeur des condensateurs de l'oscillateur
-
-![AN2867 - Guidelines for oscillator design on STM8AF-AL-S and STM32 MCUs-MPUs](https://github.com/user-attachments/assets/2fa018cc-c2d4-456b-a7b7-9c696e1baa51)
-
-- $R_{Ext}$ : Généralement non-utilisé
-- $C_{stray} = 5pF$ : _Stray capacitance_ du STM32 et du PCB
-- $C_{load} = 20pF$ : _Load capacitance_ de l'oscillateur
-- $C_{L} = C_{L1} = C_{L2}$ : Valeur des condensateur externes
-
-$$
-C_{load} = \frac{C_{L1} * C_{L2}}{C_{L1} + C_{L2}} + C_s \Rightarrow C_{L} = 2 * (C_{load} - C_{stray})
-$$
-$$
-C_{L} = 2 * (20 pF - 5 pF)
-$$
-$$
-C_{L} = 30 pF
-$$
+# Microcontroller - STM32G474RBT6 - STMicroelectronics
+## Reset
+> ![image](https://github.com/user-attachments/assets/f055e28b-7c94-4ed4-84cb-6c7e77f858f3)  
+> STM32G474RBT6 Datasheet, section 5.3.15
