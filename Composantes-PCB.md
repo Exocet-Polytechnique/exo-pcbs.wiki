@@ -1,5 +1,8 @@
 # Microcontroller - STM32G474RBT6 - STMicroelectronics
 ## Reset
+> ![image](https://github.com/user-attachments/assets/f055e28b-7c94-4ed4-84cb-6c7e77f858f3)
+> 
+> STM32G474RBT6 Datasheet, section 5.3.15
 
 # LEDs
 
