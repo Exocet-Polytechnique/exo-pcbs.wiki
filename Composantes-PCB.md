@@ -48,7 +48,11 @@ $$
 > ![image](https://github.com/user-attachments/assets/f055e28b-7c94-4ed4-84cb-6c7e77f858f3)  
 > STM32G474RBT6 Datasheet, section 5.3.15
 
-# Voltage Regulator 3.3V-5V - LD39050PU33R - STMicroelectronics
-## Operating mode: Slope control
-> ![image](https://github.com/user-attachments/assets/f228cfe5-fb5d-4c8f-8fd8-c9885254f58a)  
-> LD39050PU33R Datasheet, section operating modes
+# CAN Transceiver - SN65HVD230DR - Texas Instruments
+## Operating Mode: Slope Control
+> Références:
+>> ![Table 6. TRANSCEIVER MODES (SN65HVD230, SN65HVD231)](https://github.com/user-attachments/assets/8de78d96-8681-4a6c-b525-ca31c8f9a914)
+>> Datasheet _LD39050PU33R_, section _OPERATING MODES - Slope Control_ et tableau 6 _TRANSCEIVER MODES (SN65HVD230, SN65HVD231)_
+>
+>> ![Waveshare SN65HVD230 CAN Board](https://github.com/user-attachments/assets/374610a1-3049-40c5-be19-a74569a96790)  
+>> [Waveshare SN65HVD230 CAN Board](https://www.waveshare.com/wiki/SN65HVD230_CAN_Board)
