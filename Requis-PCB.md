@@ -19,10 +19,10 @@
   - [x] Trous de montage (emplacement à déterminer avec l'équipe de structure)
   - [ ] **DELs :**
     - [ ] 1 DEL par périphérique connecté
-    - [ ] 1 DEL pour l'état du STM32
+    - [x] 1 DEL pour l'état du STM32
     - [x] 1 DEL pour l'alimentation
-  - [ ] **Boutons :**
-    - [ ] Bouton pour reset le programme (à déterminer)
+  - [x] **Boutons :**
+    - [x] Bouton pour reset le programme (à déterminer)
   
 
 ## Cockpit (1)
