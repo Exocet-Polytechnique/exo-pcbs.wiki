@@ -47,3 +47,8 @@ $$
 ## Reset
 > ![image](https://github.com/user-attachments/assets/f055e28b-7c94-4ed4-84cb-6c7e77f858f3)  
 > STM32G474RBT6 Datasheet, section 5.3.15
+
+# Voltage Regulator 3.3V-5V - LD39050PU33R - STMicroelectronics
+## Operating mode: Slope control
+> ![image](https://github.com/user-attachments/assets/f228cfe5-fb5d-4c8f-8fd8-c9885254f58a)  
+> LD39050PU33R Datasheet, section operating modes
