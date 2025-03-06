@@ -9,7 +9,7 @@
 |C15,C16|30p|~|Capacitor_SMD:C_0603_1608Metric|C1658|
 |D1|GREEN|~|LED_SMD:LED_0603_1608Metric|C2297|
 |D2|YELLOW|~|LED_SMD:LED_0603_1608Metric|C2296|
-|F1|2A|~|||
+|F1|2A|~||C206907|
 |J1|Network Connector|~|||
 |R1|47|~|Resistor_SMD:R_0603_1608Metric|C23182|
 |R2|40|~|||
