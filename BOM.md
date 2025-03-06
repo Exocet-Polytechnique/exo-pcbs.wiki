@@ -7,8 +7,8 @@
 |C7|10n|~|Capacitor_SMD:C_0603_1608Metric|C57112|
 |C13|4.7u|~|Capacitor_SMD:C_0603_1608Metric|C19666|
 |C15,C16|30p|~|Capacitor_SMD:C_0603_1608Metric|C1658|
-|D1|GREEN|~|||
-|D2|YELLOW|~|||
+|D1|GREEN|~|LED_SMD:LED_0603_1608Metric|C2297|
+|D2|YELLOW|~|LED_SMD:LED_0603_1608Metric|C2296|
 |F1|2A|~|||
 |J1|Network Connector|~|||
 |R1|47|~|||
