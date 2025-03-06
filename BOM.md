@@ -11,10 +11,10 @@
 |D2|YELLOW|~|LED_SMD:LED_0603_1608Metric|C2296|
 |F1|2A|~|||
 |J1|Network Connector|~|||
-|R1|47|~|||
+|R1|47|~|Resistor_SMD:R_0603_1608Metric|C23182|
 |R2|40|~|||
 |R4|80|~|||
-|R5|10k|~|||
+|R5|10k|~|Resistor_SMD:R_0603_1608Metric|C25804|
 |U1|LD39050PU33R|https://www.st.com/content/ccc/resource/technical/document/datasheet/12/43/cc/93/21/f6/41/66/CD00227527.pdf/files/CD00227527.pdf/jcr:content/translations/en.CD00227527.pdf|Package_DFN_QFN:DFN-6-1EP_3x3mm_P0.95mm_EP1.7x2.6mm||
 |U2|STM32G474RBT6|https://www.st.com/resource/en/datasheet/stm32g474rb.pdf|Package_QFP:LQFP-64_10x10mm_P0.5mm||
 |U3|SN65HVD230|http://www.ti.com/lit/ds/symlink/sn65hvd230.pdf|Package_SO:SOIC-8_3.9x4.9mm_P1.27mm||
