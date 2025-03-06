@@ -2,11 +2,11 @@
 
 |Reference|Value|Datasheet|Footprint|JLCPCB|
 |--|--|--|--|--|
-|C1,C3,C6,C9,C10,C11,C12,C14,C17|100n|~||C14663|
-|C2,C4,C5,C8|1u|~||C15849|
-|C7|10n|~||C57112|
-|C13|4.7u|~||C19666|
-|C15,C16|30p|~||C1658|
+|C1,C3,C6,C9,C10,C11,C12,C14,C17|100n|~|Capacitor_SMD:C_0603_1608Metric|C14663|
+|C2,C4,C5,C8|1u|~|Capacitor_SMD:C_0603_1608Metric|C15849|
+|C7|10n|~|Capacitor_SMD:C_0603_1608Metric|C57112|
+|C13|4.7u|~|Capacitor_SMD:C_0603_1608Metric|C19666|
+|C15,C16|30p|~|Capacitor_SMD:C_0603_1608Metric|C1658|
 |D1|GREEN|~|||
 |D2|YELLOW|~|||
 |F1|2A|~|||
