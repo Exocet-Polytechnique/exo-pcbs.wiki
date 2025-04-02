@@ -55,13 +55,12 @@ $$
 
 # CAN Transceiver - SN65HVD230DR - Texas Instruments
 ## Operating Mode: Slope Control
->> ### Datasheet _LD39050PU33R_, section _OPERATING MODES - Slope Control_ et tableau 6. _TRANSCEIVER MODES (SN65HVD230, SN65HVD231)_
+>> ### LD39050PU33R Datasheet, section _OPERATING MODES - Slope Control_ & table 6. _TRANSCEIVER MODES (SN65HVD230, SN65HVD231)_
 >> ![Table 6. TRANSCEIVER MODES (SN65HVD230, SN65HVD231)](https://github.com/user-attachments/assets/8de78d96-8681-4a6c-b525-ca31c8f9a914)
 >
 >> ### [Waveshare SN65HVD230 CAN Board](https://www.waveshare.com/wiki/SN65HVD230_CAN_Board)
 >> ![Waveshare SN65HVD230 CAN Board](https://github.com/user-attachments/assets/374610a1-3049-40c5-be19-a74569a96790)
 
 # Voltage Regulator 3.3V-5V - LD39050PU33R - STMicroelectronics
-> References:
->> # 
+>> ### NUCLEO-G474RE Schematic, page 6
 >> ![image](https://github.com/user-attachments/assets/b14462ef-b74c-4576-9d70-adb724845334)
