@@ -66,7 +66,15 @@ $$
 # STLINK-V3MINIE Connection
 La connection sur le PCB est un effet mirroir de la connection sur le STLINK-V3MINIE (_Pads for BTB connector (CN2)_). Un adaptateur femelle-femelle doit être utilisée pour connecter le PCB et le STLINK-V3MINIE.
 >> ### STLINK-V3MINIE User Manual, page 7
->> ![image](https://github.com/user-attachments/assets/238d6aff-60c3-4e22-96bf-7cf87c4e15b4)
+>> ![image](https://github.com/user-attachments/assets/94e3eef0-61fb-4a9d-987c-4c211c731d39)
+## ST-LINK Connection
+>> ### NUCLEO-G474RE Schematic, page 7
+>> ![image](https://github.com/user-attachments/assets/8ff83b58-8deb-457a-bd6a-d7ea153ad4cc)
+>
+>> ### NUCLEO-G474RE Schematic, page 2
+>> ![image](https://github.com/user-attachments/assets/c1c5ad3a-43d3-471f-9a60-c3d8cbd54c22)
+
+
 
 
 
