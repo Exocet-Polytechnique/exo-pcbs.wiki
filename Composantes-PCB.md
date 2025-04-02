@@ -45,10 +45,12 @@ $$
 
 # Microcontroller - STM32G474RBT6 - STMicroelectronics
 ## Reset
-> ![image](https://github.com/user-attachments/assets/f055e28b-7c94-4ed4-84cb-6c7e77f858f3)  
-> STM32G474RBT6 Datasheet, section 5.3.15
->> Nulceo schematic
->> ![image](https://github.com/user-attachments/assets/7ba5c9fb-408a-48c9-a62f-71581bdf49c6)
+>> # STM32G474RBT6 Datasheet, section 5.3.15
+>> ![image](https://github.com/user-attachments/assets/f055e28b-7c94-4ed4-84cb-6c7e77f858f3)  
+>
+>> NUCLEO-G474RE Schematic, page 3
+>> ![image](https://github.com/user-attachments/assets/ec6b5413-c160-4954-aa89-2da2157e243c)
+
 
 
 # CAN Transceiver - SN65HVD230DR - Texas Instruments
