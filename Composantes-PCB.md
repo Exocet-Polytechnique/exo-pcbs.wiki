@@ -1,3 +1,13 @@
+# CAN Transceiver - SN65HVD230DR - Texas Instruments
+## Operating Mode: Slope Control
+>> ### LD39050PU33R Datasheet, section _OPERATING MODES - Slope Control_ & table 6. _TRANSCEIVER MODES (SN65HVD230, SN65HVD231)_
+>> ![Table 6. TRANSCEIVER MODES (SN65HVD230, SN65HVD231)](https://github.com/user-attachments/assets/8de78d96-8681-4a6c-b525-ca31c8f9a914)
+>
+>> ### [Waveshare SN65HVD230 CAN Board](https://www.waveshare.com/wiki/SN65HVD230_CAN_Board)
+>> ![Waveshare SN65HVD230 CAN Board](https://github.com/user-attachments/assets/374610a1-3049-40c5-be19-a74569a96790)
+
+
+
 # HSE Oscillator 8MHz - X49SM8MSD2SC (High-Speed External)
 
 ## Valeur des condensateurs de l'oscillateur
@@ -53,13 +63,12 @@ $$
 
 
 
-# CAN Transceiver - SN65HVD230DR - Texas Instruments
-## Operating Mode: Slope Control
->> ### LD39050PU33R Datasheet, section _OPERATING MODES - Slope Control_ & table 6. _TRANSCEIVER MODES (SN65HVD230, SN65HVD231)_
->> ![Table 6. TRANSCEIVER MODES (SN65HVD230, SN65HVD231)](https://github.com/user-attachments/assets/8de78d96-8681-4a6c-b525-ca31c8f9a914)
->
->> ### [Waveshare SN65HVD230 CAN Board](https://www.waveshare.com/wiki/SN65HVD230_CAN_Board)
->> ![Waveshare SN65HVD230 CAN Board](https://github.com/user-attachments/assets/374610a1-3049-40c5-be19-a74569a96790)
+# STLINK-V3MINIE Connection
+>> ### STLINK-V3MINIE User Manual, page 7
+>> ![image](https://github.com/user-attachments/assets/238d6aff-60c3-4e22-96bf-7cf87c4e15b4)
+
+
+
 
 # Voltage Regulator 3.3V-5V - LD39050PU33R - STMicroelectronics
 >> ### NUCLEO-G474RE Schematic, page 6
