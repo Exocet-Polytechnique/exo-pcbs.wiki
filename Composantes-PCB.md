@@ -45,22 +45,21 @@ $$
 
 # Microcontroller - STM32G474RBT6 - STMicroelectronics
 ## Reset
->> # STM32G474RBT6 Datasheet, section 5.3.15
+>> ### STM32G474RBT6 Datasheet, section 5.3.15
 >> ![image](https://github.com/user-attachments/assets/f055e28b-7c94-4ed4-84cb-6c7e77f858f3)  
 >
->> NUCLEO-G474RE Schematic, page 3
+>> ### NUCLEO-G474RE Schematic, page 3
 >> ![image](https://github.com/user-attachments/assets/ec6b5413-c160-4954-aa89-2da2157e243c)
 
 
 
 # CAN Transceiver - SN65HVD230DR - Texas Instruments
 ## Operating Mode: Slope Control
-> Références:
+>> ### Datasheet _LD39050PU33R_, section _OPERATING MODES - Slope Control_ et tableau 6. _TRANSCEIVER MODES (SN65HVD230, SN65HVD231)_
 >> ![Table 6. TRANSCEIVER MODES (SN65HVD230, SN65HVD231)](https://github.com/user-attachments/assets/8de78d96-8681-4a6c-b525-ca31c8f9a914)
->> Datasheet _LD39050PU33R_, section _OPERATING MODES - Slope Control_ et tableau 6. _TRANSCEIVER MODES (SN65HVD230, SN65HVD231)_
 >
->> ![Waveshare SN65HVD230 CAN Board](https://github.com/user-attachments/assets/374610a1-3049-40c5-be19-a74569a96790)  
->> [Waveshare SN65HVD230 CAN Board](https://www.waveshare.com/wiki/SN65HVD230_CAN_Board)
+>> ### [Waveshare SN65HVD230 CAN Board](https://www.waveshare.com/wiki/SN65HVD230_CAN_Board)
+>> ![Waveshare SN65HVD230 CAN Board](https://github.com/user-attachments/assets/374610a1-3049-40c5-be19-a74569a96790)
 
 # Voltage Regulator 3.3V-5V - LD39050PU33R - STMicroelectronics
 > References:
