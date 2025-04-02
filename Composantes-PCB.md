@@ -56,3 +56,8 @@ $$
 >
 >> ![Waveshare SN65HVD230 CAN Board](https://github.com/user-attachments/assets/374610a1-3049-40c5-be19-a74569a96790)  
 >> [Waveshare SN65HVD230 CAN Board](https://www.waveshare.com/wiki/SN65HVD230_CAN_Board)
+
+
+# Voltage Regulator 3.3V-5V - LD39050PU33R - STMicroelectronics
+>> 
+![image](https://github.com/user-attachments/assets/b14462ef-b74c-4576-9d70-adb724845334)
