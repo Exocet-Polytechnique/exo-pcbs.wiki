@@ -47,6 +47,9 @@ $$
 ## Reset
 > ![image](https://github.com/user-attachments/assets/f055e28b-7c94-4ed4-84cb-6c7e77f858f3)  
 > STM32G474RBT6 Datasheet, section 5.3.15
+>> Nulceo schematic
+>> ![image](https://github.com/user-attachments/assets/7ba5c9fb-408a-48c9-a62f-71581bdf49c6)
+
 
 # CAN Transceiver - SN65HVD230DR - Texas Instruments
 ## Operating Mode: Slope Control
@@ -57,7 +60,7 @@ $$
 >> ![Waveshare SN65HVD230 CAN Board](https://github.com/user-attachments/assets/374610a1-3049-40c5-be19-a74569a96790)  
 >> [Waveshare SN65HVD230 CAN Board](https://www.waveshare.com/wiki/SN65HVD230_CAN_Board)
 
-
 # Voltage Regulator 3.3V-5V - LD39050PU33R - STMicroelectronics
->> 
-![image](https://github.com/user-attachments/assets/b14462ef-b74c-4576-9d70-adb724845334)
+> References:
+>> # 
+>> ![image](https://github.com/user-attachments/assets/b14462ef-b74c-4576-9d70-adb724845334)
