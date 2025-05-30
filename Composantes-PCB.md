@@ -31,6 +31,27 @@ $$
 
 # LEDs
 
+## Green LED - KT-0805G
+> ### KT-0805G Datasheet
+> - LED forward voltage (min): 2.8V
+> - LED forward voltage (max): 2.9V
+> - LED forward voltage (typical): 2.9V
+> - LED forward current (max continuous): 20mA (max brightness)
+> - LED forward current (max peak): 100mA
+- Target current: 5mA (25% brightness)
+- Resistor value: $R = \frac{V_{source} - V_{LED}}{I} = \frac{3.3\text{V} - 2.9\text{V}}{0.005\text{A}} = 80 \Omega$
+
+## Yellow LED - KT-0805Y
+> ### KT-0805Y Datasheet
+> - LED forward voltage (min): 2.0V
+> - LED forward voltage (max): 2.2V
+> - LED forward voltage (typical): 2.1V
+> - LED forward current (max continuous): 20mA (max brightness)
+> - LED forward current (max peak): 100mA
+- Target current: 5mA (25% brightness)
+- Resistor value: $R = \frac{V_{source} - V_{LED}}{I} = \frac{3.3\text{V} - 2.1\text{V}}{0.005\text{A}} = 240 \Omega$
+
+
 ### Choix de la résistance des LED d'Alimentation et d'État
 $$
 R = \frac{V_{in} - V_{LED}}{I_{LED}}
