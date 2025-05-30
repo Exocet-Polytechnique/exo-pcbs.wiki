@@ -52,28 +52,6 @@ $$
 - Resistor value: $R = \frac{V_{source} - V_{LED}}{I} = \frac{3.3\text{V} - 2.1\text{V}}{0.005\text{A}} = 240 \Omega$
 
 
-### Choix de la résistance des LED d'Alimentation et d'État
-$$
-R = \frac{V_{in} - V_{LED}}{I_{LED}}
-$$
-$$
-R = \frac{5V - 2V}{0.02 \text{A}}
-$$
-$$
-R = 150 \Omega
-$$
-
-### Choix de la résistance des LED des périphériques (bleues)
-$$
-R = \frac{V_{in} - V_{LED}}{I_{LED}}
-$$
-$$
-R = \frac{5V - 3.05V}{0.02 \text{A}}
-$$
-$$
-R = 97.5 \Omega
-$$
-
 # Microcontroller - STM32G474RBT6 - STMicroelectronics
 ## Reset
 >> ### STM32G474RBT6 Datasheet, section 5.3.15
