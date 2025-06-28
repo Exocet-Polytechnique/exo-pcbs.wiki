@@ -67,6 +67,8 @@ Les éléments suivants sont inclus dans le template:
 - [ ] 1 Circuits MOSFETs pour contrôler l'entrée en puissance du moteur
 - [ ] 1 Pull-Down et autres circuits pour la boucle HVIL
 
+# Extensions de _boards_ (HAT)
+
 ## Raspberry Pi (écran) (HAT01)
 - [ ] Connecteur GPIO RPi (voir [Exospine V2](https://github.com/Exocet-Polytechnique/ExospineV2))
 - [ ] Alimentation RPi
