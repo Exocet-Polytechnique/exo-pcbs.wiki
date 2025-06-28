@@ -25,11 +25,13 @@ Les éléments suivants sont inclus dans le template:
 - [x] 1 DEL pour l'alimentation (vert)
 - [x] Bouton _RESET_
 
-## Cockpit ([PCB01](https://github.com/Exocet-Polytechnique/exo-pcbs/wiki/PCB01-%E2%80%90-Cockpit))
+## Cockpit (PCB01)
+> Liens: [page wiki](https://github.com/Exocet-Polytechnique/exo-pcbs/wiki/PCB01-%E2%80%90-Cockpit), [issue](https://github.com/Exocet-Polytechnique/exo-pcbs/issues/6)
 - [x] 3 entrées GPIO (boutons)
 - [x] 3 sorties GPIO (DEL d'état)
 
-## Plaque H2 ([PCB02](https://github.com/Exocet-Polytechnique/exo-pcbs/wiki/PCB02-%E2%80%90-Plaque-H2))
+## Plaque H2 (PCB02)
+> Liens: [page wiki](https://github.com/Exocet-Polytechnique/exo-pcbs/wiki/PCB02-%E2%80%90-Plaque-H2), [issue](https://github.com/Exocet-Polytechnique/exo-pcbs/issues/9)
 - [ ] 2 connecteurs pour manomètres (4 pins)
 - [ ] 3 connecteurs pour les actuateurs des valves (6 pins)
 - [ ] 3 DELs pour l'état des actuateurs des valves (couleur au choix)
@@ -37,6 +39,7 @@ Les éléments suivants sont inclus dans le template:
 - [ ] 3 connecteurs pour capteur de température (voir Contrôleurs de Fuel Cells)
 
 ## Batteries de télémétrie (PCB03)
+> Liens: [issue](https://github.com/Exocet-Polytechnique/exo-pcbs/issues/8)
 - [x] 1 LTC2944 (*battery gauge*)
 - [x] 1 Connecteur pour capteur de température: JST PH 3 pin (réutiliser celui de l'an dernier étant donné qu'ils sont déjà assemblés sur les capteurs)
 - [ ] 1 EEPROM ou autre forme de mémoire morte ré-écrivable
@@ -46,6 +49,7 @@ Les éléments suivants sont inclus dans le template:
 - [ ] 1 _Regulator_ pour convertir le 24V de la batterie en 5V (c'est ce PCB qui va alimenter les autres à travers les connexions GND/24V/5V du connecteur du bus CAN)
 
 ## Contrôle puissance (PCB04)
+> Liens: [issue](https://github.com/Exocet-Polytechnique/exo-pcbs/issues/11)
 ### Contrôleurs de _fuel cell_ (on n'utilisera que la moitié pour l'instant)
 - [ ] 2 Connecteurs UART (_?_ pins) pour les contrôleurs de FC
 - [ ] 2 Connecteurs pour capteurs de température (JST PH 3 pin)
@@ -70,6 +74,7 @@ Les éléments suivants sont inclus dans le template:
 # Extensions de _boards_ (HAT)
 
 ## Raspberry Pi (écran) (HAT01)
+> Liens: [issue](https://github.com/Exocet-Polytechnique/exo-pcbs/issues/12)
 - [ ] Connecteur GPIO RPi (voir [Exospine V2](https://github.com/Exocet-Polytechnique/ExospineV2))
 - [ ] Alimentation RPi
 - [ ] MCP2515T-I (CAN controller)
