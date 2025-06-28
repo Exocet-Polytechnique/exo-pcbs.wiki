@@ -25,11 +25,11 @@ Les éléments suivants sont inclus dans le template:
 - [x] 1 DEL pour l'alimentation (vert)
 - [x] Bouton _RESET_
 
-## [Cockpit](https://github.com/Exocet-Polytechnique/exo-pcbs/wiki/PCB01-%E2%80%90-Cockpit) (PCB01)
+## Cockpit ([PCB01](https://github.com/Exocet-Polytechnique/exo-pcbs/wiki/PCB01-%E2%80%90-Cockpit))
 - [x] 3 entrées GPIO (boutons)
 - [x] 3 sorties GPIO (DEL d'état)
 
-## Plaque H2 (PCB02)
+## Plaque H2 ([PCB02](https://github.com/Exocet-Polytechnique/exo-pcbs/wiki/PCB02-%E2%80%90-Plaque-H2))
 - [ ] 2 connecteurs pour manomètres (4 pins)
 - [ ] 3 connecteurs pour les actuateurs des valves (6 pins)
 - [ ] 3 DELs pour l'état des actuateurs des valves (couleur au choix)
