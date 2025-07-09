@@ -21,8 +21,8 @@ Les éléments suivants sont inclus dans le template:
 - [x] Plans GND et Vcc
 - [x] Trous de montage
 - [x] **DELs :**
-- [x] 1 DEL pour l'état du STM32 (jaune)
-- [x] 1 DEL pour l'alimentation (vert)
+    - [x] 1 DEL pour l'état du STM32 (jaune)
+    - [x] 1 DEL pour l'alimentation (vert)
 - [x] Bouton _RESET_
 
 ## Cockpit (PCB01)
