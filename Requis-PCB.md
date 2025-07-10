@@ -39,7 +39,7 @@ Les éléments suivants sont inclus dans le template:
 - [ ] 3 connecteurs pour capteur de température (voir Contrôleurs de Fuel Cells)
 
 ## Batteries de télémétrie (PCB03)
-> Liens: [issue](https://github.com/Exocet-Polytechnique/exo-pcbs/issues/8)
+> Liens: [page wiki](https://github.com/Exocet-Polytechnique/exo-pcbs/wiki/PCB03-%E2%80%90-Batteries-de-t%C3%A9l%C3%A9m%C3%A9trie), [issue](https://github.com/Exocet-Polytechnique/exo-pcbs/issues/8)
 - [x] 1 LTC2944 (*battery gauge*)
 - [x] 1 Connecteur pour capteur de température: JST PH 3 pin (réutiliser celui de l'an dernier étant donné qu'ils sont déjà assemblés sur les capteurs)
 - [ ] 1 EEPROM ou autre forme de mémoire morte ré-écrivable
@@ -49,7 +49,7 @@ Les éléments suivants sont inclus dans le template:
 - [ ] 1 _Regulator_ pour convertir le 24V de la batterie en 5V (c'est ce PCB qui va alimenter les autres à travers les connexions GND/24V/5V du connecteur du bus CAN)
 
 ## Contrôle puissance (PCB04)
-> Liens: [issue](https://github.com/Exocet-Polytechnique/exo-pcbs/issues/11)
+> Liens: [page wiki](https://github.com/Exocet-Polytechnique/exo-pcbs/wiki/PCB04-%E2%80%90-Contr%C3%B4le-puissance), [issue](https://github.com/Exocet-Polytechnique/exo-pcbs/issues/11)
 ### Contrôleurs de _fuel cell_ (on n'utilisera que la moitié pour l'instant)
 - [ ] 2 Connecteurs UART (_?_ pins) pour les contrôleurs de FC
 - [ ] 2 Connecteurs pour capteurs de température (JST PH 3 pin)
