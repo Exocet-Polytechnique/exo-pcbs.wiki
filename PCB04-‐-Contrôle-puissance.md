@@ -22,6 +22,25 @@
 
 # Calculs
 
+# Recherche
+## 19/07/2025 sur les transistors à utiliser pour le système de puissance et les circuits de contrôle:
+### Types de transistors
+- Rares sont les _Power MOSFET_ avec les caractéristiques qu'il nous faut pour **à la fois** 100A et 48V
+- Opter plutôt pour un IGBT et le considérer comme un MOSFET (avec une diode entre source et drain)
+- Les IGBT p-types semblent très rares, il faut donc faire un high-side switch avec des IGBT N-Type, avec la source du côté avec la plus basse tension. Rappel: pour un n-type, la diode parasite laisse passer le courant de la source au drain.
+
+### Circuit de transistors de puissance:
+- Il faut mettre deux transistors _back-to-back_ pour contrôler la direction du courant (sinon la diode parasite laisse toujours passer dans un sens)
+- Pour des transistors _n-type_, les deux sources sont connectées
+
+### Circuit de contrôle:
+- On peut utiliser un _high-side n-type gate driver_ pour contrôler le transistors. Quelques exemples:
+  - [LM74502 de TI](https://www.ti.com/lit/ds/symlink/lm74502.pdf?ts=1752912255299): +65V source/drain, exemple avec _back-to-back_ n-type;
+  - [AUIR3241S de infineon](https://www.infineon.com/assets/row/public/documents/10/49/infineon-auir3241str-ds-en.pdf): charactéristiques similaires au LM74502
+  - [LTC7000A de Analog](https://www.analog.com/media/en/technical-documentation/data-sheets/ltc7000a.pdf): jusqu'à +150V source/drain, pas sur qu'on puisse l'utiliser en _back-to-back_ (mais ils le mentionnent...), vient avec un current sense.
+- Éventuellement, il faudrait peut-être considérer aussi l'isolation des MOSFETs avec le reste du circuit
+
+
 # BOM
 | nom     | quantité | footprint      | lien JLCPCB |
 | ------- | -------- | -------------- | ----------- |
