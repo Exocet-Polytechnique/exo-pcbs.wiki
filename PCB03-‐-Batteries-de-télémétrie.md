@@ -42,6 +42,12 @@ $$
 
 Ainsi, on peut prendre une résistance shunt de $5 m\Omega$ ou moins.
 
+# Adresses I2C
+| nom                     | adresse (7 bits) |
+| ----------------------- | ---------------- |
+| LTC2944 (battery gauge) | `0b1100100`      |
+| M24C02-W (EEPROM)       | `0b1010000`      |
+
 # BOM
 | nom     | quantité | footprint      | lien JLCPCB |
 | ------- | -------- | -------------- | ----------- |
