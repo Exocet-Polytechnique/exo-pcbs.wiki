@@ -9,17 +9,17 @@
 
 # Calculs
 ## 1. Courant moyen et max dans le réseau
-| Composant    | Quantité | Moyen  | Peak   | Total (moy) | Total (peak) |
-| ------------ | -------- | ------ | ------ | ----------- | ------------ |
-| STM32G474    | 4        | 70 mA  | 130 mA | 280 mA      | 520 mA       |
-| RPi 4B       | 1        | 3 A    | 4 A    | 3 A         | 4 A          |
-| Ard. MKR     | 1        | 100 mA | 140 mA | 100 mA      | 140 mA       |
-| Écran        | 1        | 1.5 A  | 2 A    | 1.5 A       | 2 A          |
-| Manomètres   | 2        | 20 mA  | 40 mA  | 40 mA       | 80 mA        |
-| Actuateurs   | 3        | 50 mA  | 300 mA | 150 mA      | 900 mA       |
-| DC-DC        | 1        | 1 A    | 2 A    | 1 A         | 2 A          |
-| Autres       | N/A      |        |        | 2 A         | 3 A          |
-| Grand tot.   |          |        |        | 8.07 A      | 12.64 A      |
+| Composant    | Quantité | Moyen  | Peak   | Total (moy) | Total (peak) | Alimentation |
+| ------------ | -------- | ------ | ------ | ----------- | ------------ | ------------ |
+| STM32G474    | 4        | 70 mA  | 130 mA | 280 mA      | 520 mA       | 5 V (3.3 v)  |
+| RPi 4B       | 1        | 3 A    | 4 A    | 3 A         | 4 A          | 5 V          |
+| Ard. MKR     | 1        | 100 mA | 140 mA | 100 mA      | 140 mA       | 5 V          |
+| Écran        | 1        | 1.5 A  | 2 A    | 1.5 A       | 2 A          | 5 V          |
+| Manomètres   | 2        | 20 mA  | 40 mA  | 40 mA       | 80 mA        | 24 V         |
+| Actuateurs   | 3        | 50 mA  | 300 mA | 150 mA      | 900 mA       | 24 V         |
+| DC-DC        | 1        | 1 A    | 2 A    | 1 A         | 2 A          | 24 V (12 V)  |
+| Autres       | N/A      |        |        | 2 A         | 3 A          | 5 V          |
+| Grand tot.   |          |        |        | 8.07 A      | 12.64 A      |              |
 
 Sources:
 - STM32G474: [datasheet](https://polymtlca0.sharepoint.com/:b:/r/sites/Exocet/Shared%20Documents/General/2-%20Documents%20Actifs%20(2024-2025)/1-%20Embarqu%C3%A9%20+%20%C3%89lectrique/Datasheets/PCB%20Components/Microcontroller%20-%20STM32G474RBT6%20-%20STMicroelectronics/stm32g474rb%20series%20-%20Datasheet.pdf?csf=1&web=1&e=gmXtUn)
