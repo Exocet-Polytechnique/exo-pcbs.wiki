@@ -9,18 +9,17 @@
 
 # Calculs
 ## 1. Courant moyen et max dans le réseau
-| Composant    | Quantité | Moyen  | Max    | Total (moy) | Total (max) |
-| ------------ | -------- | ------ | ------ | ----------- | ----------- |
-| STM32G474    | 4        | 70 mA  | 130 mA | 280 mA      | 520 mA      |
-| RPi 4B       | 1        | 3 A    | 4 A    | 3 A         | 4 A         |
-| Ard. MKR     | 1        | 100 mA | 140 mA | 100 mA      | 140 mA      |
-| Écran        | 1        | 1.5 A  | 2 A    | 1.5 A       | 2 A         |
-| Manomètres   | 2        | 20 mA  | 40 mA  | 40 mA       | 80 mA       |
-| Actuateurs   | 3        | 50 mA  | 300 mA | 150 mA      | 900 mA      |
-| Gate drivers | 2        |       |        |             |             |
-| DC-DC        | 1        |       |        |             |             |
-| Autres       | N/A      |       |        | 2 A         | 3 A         |
-| Grand tot.   |          |       |        | ??? A       | ??? A       |
+| Composant    | Quantité | Moyen  | Peak   | Total (moy) | Total (peak) |
+| ------------ | -------- | ------ | ------ | ----------- | ------------ |
+| STM32G474    | 4        | 70 mA  | 130 mA | 280 mA      | 520 mA       |
+| RPi 4B       | 1        | 3 A    | 4 A    | 3 A         | 4 A          |
+| Ard. MKR     | 1        | 100 mA | 140 mA | 100 mA      | 140 mA       |
+| Écran        | 1        | 1.5 A  | 2 A    | 1.5 A       | 2 A          |
+| Manomètres   | 2        | 20 mA  | 40 mA  | 40 mA       | 80 mA        |
+| Actuateurs   | 3        | 50 mA  | 300 mA | 150 mA      | 900 mA       |
+| DC-DC        | 1        | 1 A    | 2 A    | 1 A         | 2 A          |
+| Autres       | N/A      |        |        | 2 A         | 3 A          |
+| Grand tot.   |          |        |        | 8.07 A      | 12.64 A      |
 
 Sources:
 - STM32G474: [datasheet](https://polymtlca0.sharepoint.com/:b:/r/sites/Exocet/Shared%20Documents/General/2-%20Documents%20Actifs%20(2024-2025)/1-%20Embarqu%C3%A9%20+%20%C3%89lectrique/Datasheets/PCB%20Components/Microcontroller%20-%20STM32G474RBT6%20-%20STMicroelectronics/stm32g474rb%20series%20-%20Datasheet.pdf?csf=1&web=1&e=gmXtUn)
@@ -29,9 +28,19 @@ Sources:
 - Écran: selon la [page produit](https://www.waveshare.com/5inch-hdmi-lcd-g.htm) on peut l'alimenter directement avec le Pi. Par expérience on a du mal à croire ça donc le courant a été estimé à 1.5 A (moy) / 2 A (max).
 - Manomètres: [product sheet](https://polymtlca0.sharepoint.com/:b:/r/sites/Exocet/Shared%20Documents/General/2-%20Documents%20Actifs%20(2024-2025)/1-%20Embarqu%C3%A9%20+%20%C3%89lectrique/Datasheets/Sensors/Pressure%20Sensors%20(manom%C3%A8tres)/[ms-02-225.pdf](https://polymtlca0.sharepoint.com/:b:/r/sites/Exocet/Shared%20Documents/General/2-%20Documents%20Actifs%20(2024-2025)/1-%20Embarqu%C3%A9%20+%20%C3%89lectrique/Datasheets/Sensors/Pressure%20Sensors%20(manom%C3%A8tres)/ms-02-225.pdf?csf=1&web=1&e=iqfguc)?csf=1&web=1&e=iqfguc)
 - Actuateurs: [datasheet](https://polymtlca0.sharepoint.com/:b:/r/sites/Exocet/Shared%20Documents/General/2-%20Documents%20Actifs%20(2024-2025)/1-%20Embarqu%C3%A9%20+%20%C3%89lectrique/Datasheets/Electric%20System%20Components/Actuators%20Hanbay/Manual%20R-Series%20Hanbay%20%5BUser_Manual_RDx-S-xxxPx-ver10.2_Ball_Valve_FailSafe%5D.pdf?csf=1&web=1&e=CNJuQF). La valeur max de 3 A est très élevée, mais représente surement un _peak_. Comme ces _peaks_ seront de très courte durée, il ne sont pas une valeur très réaliste du courant max. Ainsi, une valeur de 300 mA a été considérée ici.
-- Gate drivers: [Datasheet TE13830123???]() (pas encore certain de prendre celui-là mais une estimation quand même)
-- DC-DC: []()
+- DC-DC: [user manual](https://polymtlca0.sharepoint.com/:b:/r/sites/Exocet/Shared%20Documents/General/2-%20Documents%20Actifs%20(2024-2025)/1-%20Embarqu%C3%A9%20+%20%C3%89lectrique/Datasheets/Electric%20System%20Components/DC-DC%20Converter/[BLV_106_01_MUT_02.pdf](https://polymtlca0.sharepoint.com/:b:/r/sites/Exocet/Shared%20Documents/General/2-%20Documents%20Actifs%20(2024-2025)/1-%20Embarqu%C3%A9%20+%20%C3%89lectrique/Datasheets/Electric%20System%20Components/DC-DC%20Converter/BLV_106_01_MUT_02.pdf?csf=1&web=1&e=pEb1M7)?csf=1&web=1&e=pEb1M7)
 - Autres: Estimation de la consommation des capteurs de température, MOSFETs, LTC2944, boutons, DELs, pertes (ex. régulateurs), etc.
+
+## 2. Calcul de la résistance shunt
+On prendra ici un courant max de 10A, ce qui représente environ la moyenne entre les courants moyen et _peak_ calculés à la section précédente. Le courant _peak_ ne devrait de toute façon jamais être réellement atteint puisqu'il y a peu de chance que les _peak_ des appareils arrivent tous en même temps. De plus, selon la datasheet, la chute de tension aux bornes de la résistance _shunt_ peut augmenter légèrement, même si cela réduira la précision des mesures.
+
+Ainsi, on peut calculer la valeur de la résistance _shunt_ comme suit (voir section _Choosing Rsense_) de la [datasheet du LTC2944](https://polymtlca0.sharepoint.com/:b:/r/sites/Exocet/Shared%20Documents/General/2-%20Documents%20Actifs%20(2024-2025)/1-%20Embarqu%C3%A9%20+%20%C3%89lectrique/Datasheets/PCB%20Components/Battery%20Gauge%20-%20LTC2944/[2944fa.pdf](https://polymtlca0.sharepoint.com/:b:/r/sites/Exocet/Shared%20Documents/General/2-%20Documents%20Actifs%20(2024-2025)/1-%20Embarqu%C3%A9%20+%20%C3%89lectrique/Datasheets/PCB%20Components/Battery%20Gauge%20-%20LTC2944/2944fa.pdf?csf=1&web=1&e=1OU3Xb)?csf=1&web=1&e=1OU3Xb):
+
+$$
+R_{shunt} \le \frac{50 mV}{I_{max}} = \frac{50 mV}{10 A} = 5 m\Omega
+$$
+
+Ainsi, on peut prendre une résistance shunt de $5 m\Omega$ ou moins.
 
 # BOM
 | nom     | quantité | footprint      | lien JLCPCB |
