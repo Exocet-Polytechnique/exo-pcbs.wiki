@@ -53,7 +53,7 @@ Ainsi, on peut prendre une résistance shunt de $5 m\Omega$ ou moins.
 | ------- | -------- | -------------- | ----------- |
 | LTC2944 | 1        | DFN-8-EP (3x3) | [C683669](https://jlcpcb.com/partdetail/AnalogDevices-LTC2944CDDPBF/C683669) (à vérifier) |
 
-# Composantes
+# Composantes et connexions
 ## Battery Gauge - LTC2944 
 ### Circuiterie
 > Pin Functions, Datasheet, page 6
