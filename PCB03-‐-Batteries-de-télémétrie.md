@@ -55,7 +55,7 @@ Ainsi, on peut prendre une résistance shunt de $5 m\Omega$ ou moins.
 
 # Composantes
 ## Battery Gauge - LTC2944 
-### Circuits
+### Circuiterie
 > Pin Functions, Datasheet, page 6
 >> <img src="https://github.com/user-attachments/assets/814718a1-ac06-42cb-9437-712efa33fdc6" />
 > Typical Application, Datasheet, page 1
