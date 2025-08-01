@@ -54,6 +54,15 @@ Ainsi, on peut prendre une résistance shunt de $5 m\Omega$ ou moins.
 | LTC2944 | 1        | DFN-8-EP (3x3) | [C683669](https://jlcpcb.com/partdetail/AnalogDevices-LTC2944CDDPBF/C683669) (à vérifier) |
 
 # Composantes et connexions
+## EEPROM - M24C02-WMN6TP
+### Choix de l'adresse I2C
+L'adresse par défaut a été choisie en connectant E0, E1 et E2 au ground.
+> Signal description, Chip Enable (E2, E1, E0), Datasheet, page 7
+>> <img src="https://github.com/user-attachments/assets/2eb8b2d4-2a00-4768-a942-55e6a9a5711d" />
+> Device addressing, Table 2. Device select code, Datasheet, page 12
+>> <img src="https://github.com/user-attachments/assets/322a06b6-7da5-47f5-93d6-393ff4dd355b" />
+
+
 ## Battery Gauge - LTC2944 
 ### Circuiterie
 > Pin Functions, Datasheet, page 6
