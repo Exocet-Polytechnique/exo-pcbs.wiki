@@ -61,3 +61,7 @@ Ainsi, on peut prendre une résistance shunt de $5 m\Omega$ ou moins.
 >
 >> ## Typical Application, Datasheet, page 1
 >> <img src="https://github.com/user-attachments/assets/060951f8-8c50-47cb-9194-0920718bae29" />
+>
+>> ## Pin Configuration, Datasheet, page 2
+>> <img width="516" height="380" alt="image" src="https://github.com/user-attachments/assets/c5391529-3770-48c4-a807-31795c5032b7" />
+
