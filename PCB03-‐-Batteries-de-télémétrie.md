@@ -61,6 +61,9 @@ L'adresse par défaut a été choisie en connectant E0, E1 et E2 au ground.
 >> <img src="https://github.com/user-attachments/assets/2eb8b2d4-2a00-4768-a942-55e6a9a5711d" />
 > Device addressing, Table 2. Device select code, Datasheet, page 12
 >> <img src="https://github.com/user-attachments/assets/322a06b6-7da5-47f5-93d6-393ff4dd355b" />
+### Contrôle de l'écriture du EEPROM (Write Control)
+> Signal description, Write Control, Datasheet, page 7
+>> <img src="https://github.com/user-attachments/assets/80fd72c4-a8f4-4d20-b330-d6d862ff5951" />
 
 
 ## Battery Gauge - LTC2944 
