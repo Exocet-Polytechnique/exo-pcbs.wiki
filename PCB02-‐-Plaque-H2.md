@@ -20,3 +20,7 @@ Voir [la datasheet](https://www.analog.com/media/en/technical-documentation/data
 
 Schéma de l'an dernier (idéalement les brancher sur des pins séparées si possible cette année):
 ![image](https://github.com/user-attachments/assets/8fd004c7-a5a3-499c-b4f9-7b77bc77503a)
+
+# Mosfets (x 2)
+- [x] Nmos (JLCPCB: [C2590](https://jlcpcb.com/partdetail/InfineonTechnologies-IRLML2803TRPBF/C2590))
+- [x] Pmos (JLCPCB: [C2591](https://jlcpcb.com/partdetail/InfineonTechnologies-IRLML5103TRPBF/C2591))
