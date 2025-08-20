@@ -63,6 +63,13 @@ Ainsi, on peut prendre une résistance shunt de $5 m\Omega$ ou moins.
 > Pin Configuration, Datasheet, page 2
 >> <img src="https://github.com/user-attachments/assets/c5391529-3770-48c4-a807-31795c5032b7" />
 
+## DC-DC Buck Converter 24V-5V - TPSM86837
+### Circuiterie
+> Simplified Schematic, Datasheet, page 1
+>> <img src="https://github.com/user-attachments/assets/519efba7-415a-424b-8c65-649eda0b6fb3" />
+> Typical Application, Application and Implementation, Datasheet, page 19
+>> <img src="https://github.com/user-attachments/assets/f1b251f0-cac1-4390-aac6-d9555de099d2" />
+
 ## EEPROM - M24C02-WMN6TP
 ### Choix de l'adresse I2C
 L'adresse par défaut a été choisie en connectant E0, E1 et E2 au ground.
