@@ -54,6 +54,15 @@ Ainsi, on peut prendre une résistance shunt de $5 m\Omega$ ou moins.
 | LTC2944 | 1        | DFN-8-EP (3x3) | [C683669](https://jlcpcb.com/partdetail/AnalogDevices-LTC2944CDDPBF/C683669) (à vérifier) |
 
 # Composantes et connexions
+## Battery Gauge - LTC2944 
+### Circuiterie
+> Pin Functions, Datasheet, page 6
+>> <img src="https://github.com/user-attachments/assets/814718a1-ac06-42cb-9437-712efa33fdc6" />
+> Typical Application, Datasheet, page 1
+>> <img src="https://github.com/user-attachments/assets/060951f8-8c50-47cb-9194-0920718bae29" />
+> Pin Configuration, Datasheet, page 2
+>> <img src="https://github.com/user-attachments/assets/c5391529-3770-48c4-a807-31795c5032b7" />
+
 ## EEPROM - M24C02-WMN6TP
 ### Choix de l'adresse I2C
 L'adresse par défaut a été choisie en connectant E0, E1 et E2 au ground.
@@ -64,14 +73,3 @@ L'adresse par défaut a été choisie en connectant E0, E1 et E2 au ground.
 ### Contrôle de l'écriture du EEPROM (Write Control)
 > Signal description, Write Control, Datasheet, page 7
 >> <img src="https://github.com/user-attachments/assets/80fd72c4-a8f4-4d20-b330-d6d862ff5951" />
-
-
-## Battery Gauge - LTC2944 
-### Circuiterie
-> Pin Functions, Datasheet, page 6
->> <img src="https://github.com/user-attachments/assets/814718a1-ac06-42cb-9437-712efa33fdc6" />
-> Typical Application, Datasheet, page 1
->> <img src="https://github.com/user-attachments/assets/060951f8-8c50-47cb-9194-0920718bae29" />
-> Pin Configuration, Datasheet, page 2
->> <img src="https://github.com/user-attachments/assets/c5391529-3770-48c4-a807-31795c5032b7" />
-
