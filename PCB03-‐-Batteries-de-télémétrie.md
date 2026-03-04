@@ -12,9 +12,9 @@
 | Composant    | Quantité | Moyen  | Peak   | Total (moy) | Total (peak) | Alimentation |
 | ------------ | -------- | ------ | ------ | ----------- | ------------ | ------------ |
 | STM32G474    | 4        | 70 mA  | 130 mA | 280 mA      | 520 mA       | 5 V (3.3 v)  |
-| RPi 4B       | 1        | 3 A    | 4 A    | 3 A         | 4 A          | 5 V          |
+| RPi 4B       | 1        | 3 A    | 4 A    | 626 A       | 833 mA       | 24 V         |
 | Ard. MKR     | 1        | 100 mA | 140 mA | 100 mA      | 140 mA       | 5 V          |
-| Écran        | 1        | 1.5 A  | 2 A    | 1.5 A       | 2 A          | 5 V          |
+| Écran        | 1        | 1.5 A  | 2 A    | 313 mA      | 417 mA       | 24 V         |
 | Manomètres   | 2        | 20 mA  | 40 mA  | 40 mA       | 80 mA        | 24 V         |
 | Actuateurs   | 3        | 50 mA  | 300 mA | 150 mA      | 900 mA       | 24 V         |
 | Autres       | N/A      |        |        | 2 A         | 3 A          | 5 V          |
