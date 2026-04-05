@@ -1,6 +1,4 @@
-Le Raspberry Pi sera connecté à un écran via le port micro HDMI 1.
-
-Le hat permet de se connecter au réseau CAN.
+Le Raspberry Pi sera connecté à un écran via le port micro HDMI 1. Le hat permet de se connecter au réseau CAN.
 
 # 1. Convertisseur DC-DC (24V -> 5V)
 Voir document de calculs sur le drive d'Exocet (`/2-Embarqué/Projets/HAT01 - Raspberry Pi`)
@@ -15,3 +13,4 @@ Pour la pin nRESET du MCP2515, se référer à la section 9.0 de [sa datasheet](
 Se référer à la documentation du manufacturier pour la conception de _hats_: https://github.com/raspberrypi/hats (en particulier le document `hat-board-mechanical.pdf`).
 
 # 4. Résistances pour les DEL
+D'expérience passée, nous avons remarqué que des résistances de 510 Ohm pour les DEL (alors alimentés par des signaux à 3.3V) étaient trop faibles. Les DEL étaient trop lumineuses et on même fini par cesser de fonctionner. Ainsi, nous avons doublé cette valeur pour la DEL jaune (à 1.2 kOhm) et environ quadruplé cette valeur pour la DEL verte (à 2.2 kOhm), car cette dernière est maintenant alimentée par une tension de 5 V.
